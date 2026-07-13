@@ -1,6 +1,6 @@
 # Encrypted Chat
 
-This project contains an encrypted chat application.
+This project contains an encrypted chat application with AES-256-GCM using Web Crypto API
 
 ## Overview
 
